@@ -1,0 +1,6 @@
+{
+  "name": "Sorting Algorithm Visualizer",
+  "description": "An interactive, educational sorting algorithm visualizer with decoupled step logs, semantic color coding, synchronized pseudocode, live metrics, and call-stack tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
